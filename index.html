@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cat - Website</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f8f8f8;
+            margin: 0px;
+        }
+        .nav{
+            border: 2px solid red;
+            border: none;
+            background-color: #e2e2e2;
+            padding: 1px 20px;
+            z-index: 10;
+            position: relative; 
+        }
+        .nav img{
+            vertical-align: middle;
+            margin-left: 45px;
+        }
+        .nav h2{
+            vertical-align: middle;
+            display: inline-block;
+            color: #302925;
+            font-size: 30px;
+        }
+        .anchor{
+            display: inline-block;
+            margin-left: 600px;
+        }
+        a{
+            text-decoration: none;
+            margin: 20px;
+        }
+        .btn1{
+            width: 120px;
+            height: 35px;
+            margin-right: 30px;
+            color: blue;
+            cursor: pointer;
+        }
+        .main{
+            position: relative;
+        }
+        main img{
+            width: 100%;
+            height: auto;
+            /* filter: grayscale(100%); */
+            display: block;
+            object-fit: cover;
+            z-index: 1;
+        }
+        .cover{
+            position: absolute;
+            top: 0px;
+            width: 100%;
+            padding-top: 470px;
+            text-align: center;
+            color: white;
+            z-index: 5;
+        }
+        .cover h1{
+            font-size: 40px;
+            font-weight: bolder;
+            margin-bottom: 2px;
+        }
+        .cover p{
+            font-size: 16px;
+            margin-top: 10px;
+            font-weight: lighter;
+        }
+        .btn2{
+            width: 110px;
+            height: 38px;
+            border-radius: 4px;
+            border: none;
+            background-color: #007BFF;
+            color: white;
+            font-weight: bolder;
+            cursor: pointer;
+        }
+        .cat2{
+             display: inline-block;
+             width: 50%;
+             vertical-align: middle;
+        }
+        .cat2 img{
+            width: 60%;
+            height: auto;
+            margin-top: 150px;
+            margin-left: 180px;
+        }
+        .cover2{
+              display: inline-block;
+            width: 40%;
+            margin-right: 120px;
+            margin-top: 130px;
+             vertical-align: middle;
+        }
+        .cover2 h2{
+            display: inline-block;
+            font-size: 35px;
+            font-weight: bold;
+            margin-bottom: 1px;
+            vertical-align: middle;
+            padding: 5px;
+        }
+        .cover2 p{
+            margin-top: 8px;
+            font-size: 16px;
+            text-align: justify;
+            color: #555554;
+            padding: 5px;
+        }
+         ul li{
+            font-size: 15px;
+            margin-left: 20px;
+            margin-top: 3%;
+            padding: 0px;
+         }
+         .meats-sweet{
+            text-align: center;
+            margin-top: 150px;
+         }
+         .meats-sweet h2{
+            margin-bottom: 8px;
+            color: #000000;
+            font-size: larger;
+         }
+          .meats-sweet p{
+            font-size: 13px;
+            margin-top: 1px;
+            margin-bottom: 70px;
+            color:#555554;
+          }
+          .sweetsbox{
+            text-align: center;
+          }
+          .box1, .box2, .box3, .box4 {
+  display: inline-block;
+  width: 20%;
+  vertical-align: top;
+  margin: 10px;
+}
+.box1 img, .box2 img, .box3 img, .box4 img {
+  width: 50px; 
+  height: auto;
+  margin-bottom: 10px;
+  margin-left: 100px;
+}
+
+.box1 p, .box2 p, .box3 p, .box4 p {
+    font-size: 15px;
+    color:#555554 ;
+  
+}
+ .cat3{
+             display: inline-block;
+             width: 50%;
+             vertical-align: middle;
+        }
+        .cat3 img{
+            width: 60%;
+            height: auto;
+            margin-top: 150px;
+            margin-left: 180px;
+        }
+        .cover3{
+              display: inline-block;
+            width: 40%;
+            margin-top: 130px;
+             vertical-align: middle;
+        }
+        .cover3 h2{
+            display: inline-block;
+            font-size: 35px;
+            font-weight: bold;
+            margin-bottom: 1px;
+            margin-left: 150px;
+            vertical-align: middle;
+            padding: 5px;
+        }
+        .cover3 p{
+            margin-top: 8px;
+            font-size: 16px;
+            text-align: justify;
+            color: #555554;
+            margin-left: 150px;
+            margin-top: 1px;
+            padding: 5px;
+        }
+        .btn3{
+            width: 110px;
+            height: 38px;
+            border-radius: 4px;
+            border: none;
+            background-color: #007BFF;
+            color: white;
+            font-weight: bolder;
+            cursor: pointer;
+           
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <div class="nav">
+        <nav>
+            <img src="img/cat-logo.png" class="image" alt="cat-logo" width="5%">
+            <h2>Cat</h2>
+            <div class="anchor">
+            <a href="#overview">Overview</a>
+            <a href="#whycats">Why Cats?</a>
+            <a href="#diet">Diet</a>
+            </div>
+            <button class="btn1" type="button">Adopt Meow</button>
+        </nav>
+        </div>
+    </header>
+    <main>
+        <img src="img/cat1.jpg" alt="cat-cover" title="cat 1" width="100%" height="1000px">
+        <div class="cover">
+        <h1>Cats Make Life Better</h1>
+        <p>The key to a happy life is having a cat</p>
+        <button class="btn2" type="button">Adopt Meow</button>
+        </div>
+    
+            <div class="cat2">
+                <img src="img/cat2.jpg" alt="cat2">
+            </div>
+            <div class="cover2">
+                <h2>A Walking Ego with Fur</h2>
+                <p>It’s true – cats may have an attitude. But they’re also<br>fluffy, fun-to-hold and soft.Here are some other fun<br>facts about cats:</p>
+                <ul>
+                    <li>Cats are asleep for 70% of their life</li>
+                    <li>Cats are better at problem-solving than dogs</li>
+                    <li>Cats sweat through their paws</li>
+                    <li>Abraham Lincoln kept four cats in the White House</li>
+                </ul>
+            </div>
+            <div class="meats-sweet">
+                <h2>Meats, Not Sweets</h2>
+                <p>Did you know cats can't taste sweetness? Here are <br>some treats they can't tatse:</p>
+            </div>
+            <div class="sweetsbox">
+            <div class="box1">
+                <img src="img/donuts.png" alt="">
+                <h2>Donuts</h2>
+                <p>A small fried cake of<br>sweetened dough, usuallyin<br>theshape of ring.</p>
+            </div>
+            <div class="box2">
+                <img src="img/candy.png" alt="" width="100%">
+                <h2>Candy</h2>
+                <p>A sweet food that features<br>sugar as the primary<br>ingredient.</p>
+            </div>
+            <div class="box3">
+                <img src="img/cake.png" alt="">
+                <h2>Cake</h2>
+                <p>A carefully calculated<br>motivational device that may<br>or may not exist.</p>
+            </div>
+            <div class="box4">
+                <img src="img/popsicles.png" alt="">
+                <h2>Popsicles</h2>
+                <p>A piece of flavored ice or ice<br>cream on a stick.</p>
+            </div>
+            </div>
+
+            <div class="cover3">
+                <h2>Always  Curious</h2>
+                <p>What's in this small box? What's on top this shelf? EeeekK cucumber!</p>
+            </div>
+             <div class="cat3">
+                <img src="img/cat3.jpg" alt="cat2">
+            </div>
+            <div class="btn3">
+            <button class="btn3" type="button">Adopt Meow</button>
+            </div>
+    </main>
+</body>
+</html>
